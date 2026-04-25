@@ -1,0 +1,77 @@
+# --- Secrets ---
+.env
+.env.*
+API.md
+api_keys*
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# --- Logs (large; regenerate via experiments/run_main_real.py) ---
+results/*.jsonl
+results/archive/
+
+# --- Large MockLLM ablation grids (regenerable via run scripts) ---
+results/rho_sweep_v6.csv
+results/rho_sweep.csv
+results/noise_v5.csv
+results/noise.csv
+results/timing.csv
+results/timing_v5.csv
+results/multi_injection*.csv
+results/scaling*.csv
+
+# --- Pilot / smoke / superseded CSVs ---
+results/pilot*.csv
+results/smoke*.csv
+results/decoupled_*.csv
+results/fix_before_*.csv
+results/fix_after_*.csv
+results/main.csv
+results/main_qwen*.csv
+results/main_haiku45.csv
+
+# --- Old paper-version drafts and superseded packages ---
+dist/REPORT_v7.zip
+dist/REPORT_v7_package/
+dist/Revisable_by_Design_NeurIPS2026_final.zip
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+
+# --- LaTeX build artifacts ---
+*.aux
+*.log
+*.out
+*.toc
+*.lot
+*.lof
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.blg
+
+# --- Internal working notes (in Chinese) ---
+论文整合Spec_给下一个对话.md
+实验修改方案_最终版.md
+交付_NeurIPS2026/
+
+# --- Old draft versions (kept locally for reference; final paper is in dist/) ---
+report/
+
+# --- Old artifacts in root ---
+Revisable_by_Design_NeurIPS2026_final*.zip
+"Revisable_by_Design_NeurIPS2026_final (1).zip"
+Revisable_by_Design__A_Theory_of_Streaming_LLM_Agent_Execution__*.pdf

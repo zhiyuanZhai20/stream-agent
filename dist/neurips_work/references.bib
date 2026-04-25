@@ -1,0 +1,504 @@
+% =====================================================================
+% Core LLM Agent Architectures
+% =====================================================================
+@inproceedings{yao2023react,
+  title={ReAct: Synergizing Reasoning and Acting in Language Models},
+  author={Yao, Shunyu and Zhao, Jeffrey and Yu, Dian and Du, Nan and Shafran, Izhak and Narasimhan, Karthik and Cao, Yuan},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2023}
+}
+@inproceedings{shinn2023reflexion,
+  title={Reflexion: Language Agents with Verbal Reinforcement Learning},
+  author={Shinn, Noah and Cassano, Federico and Gopinath, Ashwin and Narasimhan, Karthik and Yao, Shunyu},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2023}
+}
+@inproceedings{wang2023planandsolve,
+  title={Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models},
+  author={Wang, Lei and Xu, Wanyu and Lan, Yihuai and Hu, Zhiqiang and Lan, Yunshi and Lee, Roy Ka-Wei and Lim, Ee-Peng},
+  booktitle={Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL)},
+  year={2023}
+}
+@inproceedings{wei2022chain,
+  title={Chain-of-Thought Prompting Elicits Reasoning in Large Language Models},
+  author={Wei, Jason and Wang, Xuezhi and Schuurmans, Dale and Bosma, Maarten and Ichter, Brian and Xia, Fei and Chi, Ed and Le, Quoc and Zhou, Denny},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2022}
+}
+@inproceedings{schick2023toolformer,
+  title={Toolformer: Language Models Can Teach Themselves to Use Tools},
+  author={Schick, Timo and Dwivedi-Yu, Jane and Dess{\`i}, Roberto and Raileanu, Roberta and Lomeli, Maria and Hambro, Eric and Zettlemoyer, Luke and Cancedda, Nicola and Scialom, Thomas},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2023}
+}
+@article{wang2024survey,
+  title={A Survey on Large Language Model based Autonomous Agents},
+  author={Wang, Lei and Ma, Chen and Feng, Xueyang and Zhang, Zeyu and Yang, Hao and Zhang, Jingsen and Chen, Zhiyuan and Tang, Jiakai and Chen, Xu and Lin, Yankai and Zhao, Wayne Xin and Wei, Zhewei and Wen, Ji-Rong},
+  journal={Frontiers of Computer Science},
+  volume={18},
+  number={6},
+  pages={186345},
+  year={2024}
+}
+@article{xi2023rise,
+  title={The Rise and Potential of Large Language Model Based Agents: A Survey},
+  author={Xi, Zhiheng and Chen, Wenxiang and Guo, Xin and He, Wei and Ding, Yiwen and Hong, Boyang and Zhang, Ming and Wang, Junzhe and Jin, Senjie and Zhou, Enyu and Zheng, Rui and Fan, Xiaoran and Wang, Xiao and Xiong, Limao and Zhou, Yuhao and Wang, Weiran and Jiang, Changhao and Zou, Yicheng and Liu, Xiangyang and Yin, Zhangyue and Dou, Shihan and Weng, Rongxiang and Cheng, Wensen and Zhang, Qi and Qin, Wenjuan and Zheng, Yongyan and Qiu, Xipeng and Huang, Xuanjing and Gui, Tao},
+  journal={arXiv preprint arXiv:2309.07864},
+  year={2023}
+}
+@inproceedings{park2023generative,
+  title={Generative Agents: Interactive Simulacra of Human Behavior},
+  author={Park, Joon Sung and O'Brien, Joseph C. and Cai, Carrie J. and Morris, Meredith Ringel and Liang, Percy and Bernstein, Michael S.},
+  booktitle={Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology (UIST)},
+  year={2023}
+}
+@inproceedings{li2023camel,
+  title={CAMEL: Communicative Agents for ``Mind'' Exploration of Large Language Model Society},
+  author={Li, Guohao and Hammoud, Hasan Abed Al Kader and Itani, Hani and Khizbullin, Dmitrii and Ghanem, Bernard},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2023}
+}
+@inproceedings{chen2024agentverse,
+  title={AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors},
+  author={Chen, Weize and Su, Yusheng and Zuo, Jingwei and Yang, Cheng and Yuan, Chenfei and Chan, Chi-Min and Yu, Heyang and Lu, Yaxi and Hung, Yi-Hsin and Qian, Chen and Qin, Yujia and Cong, Xin and Xie, Ruobing and Liu, Zhiyuan and Sun, Maosong and Zhou, Jie},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2024}
+}
+@article{wang2024voyager,
+  title={Voyager: An Open-Ended Embodied Agent with Large Language Models},
+  author={Wang, Guanzhi and Xie, Yuqi and Jiang, Yunfan and Mandlekar, Ajay and Xiao, Chaowei and Zhu, Yuke and Fan, Linxi and Anandkumar, Anima},
+  journal={Transactions on Machine Learning Research},
+  year={2024}
+}
+@article{sumers2024cognitive,
+  title={Cognitive Architectures for Language Agents},
+  author={Sumers, Theodore and Yao, Shunyu and Narasimhan, Karthik and Griffiths, Thomas},
+  journal={Transactions on Machine Learning Research},
+  year={2024}
+}
+@article{mialon2023augmented,
+  title={Augmented Language Models: A Survey},
+  author={Mialon, Gr{\'e}goire and Dess{\`i}, Roberto and Lomeli, Maria and Nalmpantis, Christoforos and Pasunuru, Ram and Raileanu, Roberta and Rozi{\`e}re, Baptiste and Schick, Timo and Dwivedi-Yu, Jane and Celikyilmaz, Asli and Grave, Edouard and LeCun, Yann and Scialom, Thomas},
+  journal={Transactions on Machine Learning Research},
+  year={2023}
+}
+
+% =====================================================================
+% Multi-Agent Systems and Coordination
+% =====================================================================
+@article{wu2023autogen,
+  title={AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework},
+  author={Wu, Qingyun and Bansal, Gagan and Zhang, Jieyu and Wu, Yiran and Li, Beibin and Zhu, Erkang and Jiang, Li and Zhang, Xiaoyun and Zhang, Shaokun and Liu, Jiale and Awadallah, Ahmed Hassan and White, Ryen W. and Burger, Doug and Wang, Chi},
+  journal={arXiv preprint arXiv:2308.08155},
+  year={2023}
+}
+@inproceedings{hong2024metagpt,
+  title={MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework},
+  author={Hong, Sirui and Zhuge, Mingchen and Chen, Jiaqi and Zheng, Xiawu and Cheng, Yuheng and Wang, Jinlin and Zhang, Ceyao and Wang, Zili and Yau, Steven Ka Shing and Lin, Zijuan and Zhou, Liyang and Ran, Chenyu and Xiao, Lingfeng and Wu, Chenglin and Schmidhuber, J{\"u}rgen},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2024}
+}
+@inproceedings{qian2024chatdev,
+  title={ChatDev: Communicative Agents for Software Development},
+  author={Qian, Chen and Liu, Wei and Liu, Hongzhang and Chen, Nuo and Dang, Yufan and Li, Jiahao and Yang, Cheng and Chen, Weize and Su, Yusheng and Cong, Xin and Xu, Juyuan and Li, Dahai and Liu, Zhiyuan and Sun, Maosong},
+  booktitle={Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL)},
+  year={2024}
+}
+
+% =====================================================================
+% Human-in-the-Loop and Collaborative Agents
+% =====================================================================
+@misc{langgraph2024,
+  title={{LangGraph}: Building stateful, multi-actor applications with {LLM}s},
+  author={{LangChain}},
+  howpublished={\url{https://langchain-ai.github.io/langgraph/}},
+  year={2024}
+}
+@article{shao2024cogym,
+  title={Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration},
+  author={Shao, Yijia and Samuel, Vinay and Jiang, Yucheng and Yang, John and Yang, Diyi},
+  journal={arXiv preprint arXiv:2412.15701},
+  year={2024}
+}
+@inproceedings{huq2025cowpilot,
+  title={{CowPilot}: A Framework for Autonomous and Human-Agent Collaborative Web Navigation},
+  author={Huq, Faria and Wang, Zora Zhiruo and Xu, Frank F. and Ou, Tianyue and Zhou, Shuyan and Bigham, Jeffrey P. and Neubig, Graham},
+  booktitle={Proceedings of the Conference of the North American Chapter of the Association for Computational Linguistics: System Demonstrations (NAACL Demo)},
+  year={2025}
+}
+
+% =====================================================================
+% LLM Serving and Streaming Runtimes
+% =====================================================================
+@inproceedings{kwon2023vllm,
+  title={Efficient Memory Management for Large Language Model Serving with {PagedAttention}},
+  author={Kwon, Woosuk and Li, Zhuohan and Zhuang, Siyuan and Sheng, Ying and Zheng, Lianmin and Yu, Cody Hao and Gonzalez, Joseph E. and Zhang, Hao and Stoica, Ion},
+  booktitle={Proceedings of the 29th Symposium on Operating Systems Principles (SOSP)},
+  year={2023}
+}
+@inproceedings{zheng2024sglang,
+  title={{SGLang}: Efficient Execution of Structured Language Model Programs},
+  author={Zheng, Lianmin and Yin, Liangsheng and Xie, Zhiqiang and Sun, Chuyue and Huang, Jeff and Yu, Cody Hao and Cao, Shiyi and Kozyrakis, Christos and Stoica, Ion and Gonzalez, Joseph E. and Barrett, Clark and Sheng, Ying},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2024}
+}
+
+% =====================================================================
+% Classical AI Planning and Plan Repair
+% =====================================================================
+@inproceedings{fox2006plan,
+  title={Plan Stability: Replanning versus Plan Repair},
+  author={Fox, Maria and Gerevini, Alfonso and Long, Derek and Serina, Ivan},
+  booktitle={Proceedings of the International Conference on Automated Planning and Scheduling (ICAPS)},
+  year={2006}
+}
+@article{nebel1995plan,
+  title={Plan Reuse versus Plan Generation: A Theoretical and Empirical Analysis},
+  author={Nebel, Bernhard and Koehler, Jana},
+  journal={Artificial Intelligence},
+  volume={76},
+  number={1--2},
+  pages={427--454},
+  year={1995}
+}
+@inproceedings{holler2020htn,
+  title={{HTN} Plan Repair via Model Transformation},
+  author={H{\"o}ller, Daniel and Bercher, Pascal and Behnke, Gregor and Biundo, Susanne},
+  booktitle={Proceedings of the German Conference on Artificial Intelligence (KI)},
+  year={2020}
+}
+@article{babli2023commitment,
+  title={Plan commitment: Replanning versus plan repair},
+  author={Babli, Mohannad and Sapena, {\'O}scar and Onaindia, Eva},
+  journal={Engineering Applications of Artificial Intelligence},
+  volume={123},
+  pages={106275},
+  year={2023}
+}
+@book{ghallab2004automated,
+  title={Automated Planning: Theory and Practice},
+  author={Ghallab, Malik and Nau, Dana and Traverso, Paolo},
+  publisher={Morgan Kaufmann},
+  year={2004}
+}
+@inproceedings{valmeekam2023planbench,
+  title={{PlanBench}: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change},
+  author={Valmeekam, Karthik and Marquez, Matthew and Olmo, Alberto and Sreedharan, Sarath and Kambhampati, Subbarao},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track},
+  year={2023}
+}
+
+% =====================================================================
+% Database Transactions, Sagas, and Compensation
+% =====================================================================
+@inproceedings{garcia1987sagas,
+  title={Sagas},
+  author={Garcia-Molina, Hector and Salem, Kenneth},
+  booktitle={Proceedings of the ACM SIGMOD International Conference on Management of Data},
+  pages={249--259},
+  year={1987}
+}
+@book{elmagarmid1992transaction,
+  title={Database Transaction Models for Advanced Applications},
+  editor={Elmagarmid, Ahmed K.},
+  publisher={Morgan Kaufmann},
+  year={1992}
+}
+@book{bernstein1987concurrency,
+  title={Concurrency Control and Recovery in Database Systems},
+  author={Bernstein, Philip A. and Hadzilacos, Vassilis and Goodman, Nathan},
+  publisher={Addison-Wesley},
+  year={1987}
+}
+@book{richardson2018microservices,
+  title={Microservices Patterns: With Examples in {Java}},
+  author={Richardson, Chris},
+  publisher={Manning Publications},
+  year={2018}
+}
+
+% =====================================================================
+% Online Algorithms
+% =====================================================================
+@book{borodin2005online,
+  title={Online Computation and Competitive Analysis},
+  author={Borodin, Allan and El-Yaniv, Ran},
+  publisher={Cambridge University Press},
+  year={2005}
+}
+@article{karlin1994competitive,
+  title={Competitive Randomized Algorithms for Nonuniform Problems},
+  author={Karlin, Anna R. and Manasse, Mark S. and McGeoch, Lyle A. and Owicki, Susan},
+  journal={Algorithmica},
+  volume={11},
+  number={6},
+  pages={542--571},
+  year={1994}
+}
+@inproceedings{yao1977probabilistic,
+  title={Probabilistic Computations: Toward a Unified Measure of Complexity},
+  author={Yao, Andrew Chi-Chih},
+  booktitle={Proceedings of the 18th Annual Symposium on Foundations of Computer Science (FOCS)},
+  pages={222--227},
+  year={1977}
+}
+
+% =====================================================================
+% LLM Agent Benchmarks
+% =====================================================================
+@inproceedings{jimenez2024swebench,
+  title={{SWE-bench}: Can Language Models Resolve Real-World {GitHub} Issues?},
+  author={Jimenez, Carlos E. and Yang, John and Wettig, Alexander and Yao, Shunyu and Pei, Kexin and Press, Ofir and Narasimhan, Karthik},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2024}
+}
+@inproceedings{liu2024agentbench,
+  title={{AgentBench}: Evaluating {LLM}s as Agents},
+  author={Liu, Xiao and Yu, Hao and Zhang, Hanchen and Xu, Yifan and Lei, Xuanyu and Lai, Hanyu and Gu, Yu and Ding, Hangliang and Men, Kaiwen and Yang, Kejuan and Zhang, Shudan and Deng, Xiang and Zeng, Aohan and Du, Zhengxiao and Zhang, Chenhui and Shen, Sheng and Zhang, Tianjun and Su, Yu and Sun, Huan and Huang, Minlie and Dong, Yuxiao and Tang, Jie},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2024}
+}
+@inproceedings{deng2023mind2web,
+  title={{Mind2Web}: Towards a Generalist Agent for the Web},
+  author={Deng, Xiang and Gu, Yu and Zheng, Boyuan and Chen, Shijie and Stevens, Sam and Wang, Boshi and Sun, Huan and Su, Yu},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track},
+  year={2023}
+}
+@inproceedings{zhou2024webarena,
+  title={{WebArena}: A Realistic Web Environment for Building Autonomous Agents},
+  author={Zhou, Shuyan and Xu, Frank F. and Zhu, Hao and Zhou, Xuhui and Lo, Robert and Sridhar, Abishek and Cheng, Xianyi and Ou, Tianyue and Bisk, Yonatan and Fried, Daniel and Alon, Uri and Neubig, Graham},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2024}
+}
+@inproceedings{yao2022webshop,
+  title={{WebShop}: Towards Scalable Real-World Web Interaction with Grounded Language Agents},
+  author={Yao, Shunyu and Chen, Howard and Yang, John and Narasimhan, Karthik},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2022}
+}
+@inproceedings{yang2024sweagent,
+  title={{SWE-agent}: Agent-Computer Interfaces Enable Automated Software Engineering},
+  author={Yang, John and Jimenez, Carlos E. and Wettig, Alexander and Lieret, Kilian and Yao, Shunyu and Narasimhan, Karthik and Press, Ofir},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2024}
+}
+
+% =====================================================================
+% LLM-as-Judge and Evaluation
+% =====================================================================
+@inproceedings{zheng2023judging,
+  title={Judging {LLM}-as-a-Judge with {MT-Bench} and {Chatbot Arena}},
+  author={Zheng, Lianmin and Chiang, Wei-Lin and Sheng, Ying and Zhuang, Siyuan and Wu, Zhanghao and Zhuang, Yonghao and Lin, Zi and Li, Zhuohan and Li, Dacheng and Xing, Eric P. and Zhang, Hao and Gonzalez, Joseph E. and Stoica, Ion},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track},
+  year={2023}
+}
+@inproceedings{liu2023geval,
+  title={{G-Eval}: {NLG} Evaluation using {GPT-4} with Better Human Alignment},
+  author={Liu, Yang and Iter, Dan and Xu, Yichong and Wang, Shuohang and Xu, Ruochen and Zhu, Chenguang},
+  booktitle={Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+  pages={2511--2522},
+  year={2023}
+}
+
+% =====================================================================
+% RLHF and Alignment
+% =====================================================================
+@inproceedings{ouyang2022training,
+  title={Training Language Models to Follow Instructions with Human Feedback},
+  author={Ouyang, Long and Wu, Jeffrey and Jiang, Xu and Almeida, Diogo and Wainwright, Carroll L. and Mishkin, Pamela and Zhang, Chong and Agarwal, Sandhini and Slama, Katarina and Ray, Alex and Schulman, John and Hilton, Jacob and Kelton, Fraser and Miller, Luke and Simens, Maddie and Askell, Amanda and Welinder, Peter and Christiano, Paul and Leike, Jan and Lowe, Ryan},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2022}
+}
+@inproceedings{christiano2017deep,
+  title={Deep Reinforcement Learning from Human Preferences},
+  author={Christiano, Paul F. and Leike, Jan and Brown, Tom B. and Martic, Miljan and Legg, Shane and Amodei, Dario},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2017}
+}
+@article{bai2022training,
+  title={Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback},
+  author={Bai, Yuntao and Jones, Andy and Ndousse, Kamal and Askell, Amanda and Chen, Anna and DasSarma, Nova and Drain, Dawn and Fort, Stanislav and Ganguli, Deep and Henighan, Tom and Joseph, Nicholas and Kadavath, Saurav and Kernion, Jackson and Conerly, Tom and El-Showk, Sheer and Elhage, Nelson and Hatfield-Dodds, Zac and Hernandez, Danny and Hume, Tristan and Johnston, Scott and Kravec, Shauna and Lovitt, Liane and Nanda, Neel and Olsson, Catherine and Amodei, Dario and Brown, Tom and Clark, Jack and McCandlish, Sam and Olah, Chris and Mann, Ben and Kaplan, Jared},
+  journal={arXiv preprint arXiv:2204.05862},
+  year={2022}
+}
+
+% =====================================================================
+% Foundation Models
+% =====================================================================
+@inproceedings{brown2020language,
+  title={Language Models are Few-Shot Learners},
+  author={Brown, Tom B. and Mann, Benjamin and Ryder, Nick and Subbiah, Melanie and Kaplan, Jared and Dhariwal, Prafulla and Neelakantan, Arvind and Shyam, Pranav and Sastry, Girish and Askell, Amanda and Agarwal, Sandhini and Herbert-Voss, Ariel and Krueger, Gretchen and Henighan, Tom and Child, Rewon and Ramesh, Aditya and Ziegler, Daniel M. and Wu, Jeffrey and Winter, Clemens and Hesse, Christopher and Chen, Mark and Sigler, Eric and Litwin, Mateusz and Gray, Scott and Chess, Benjamin and Clark, Jack and Berner, Christopher and McCandlish, Sam and Radford, Alec and Sutskever, Ilya and Amodei, Dario},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2020}
+}
+@article{touvron2023llama,
+  title={{Llama 2}: Open Foundation and Fine-Tuned Chat Models},
+  author={Touvron, Hugo and Martin, Louis and Stone, Kevin and Albert, Peter and Almahairi, Amjad and Babaei, Yasmine and Bashlykov, Nikolay and Batra, Soumya and Bhargava, Prajjwal and Bhosale, Shruti and Bikel, Dan and Blecher, Lukas and Ferrer, Cristian Canton and Chen, Moya and Cucurull, Guillem and Esiobu, David and Fernandes, Jude and Fu, Jeremy and Fu, Wenyin and Fuller, Brian and Gao, Cynthia and Goswami, Vedanuj and Goyal, Naman and Hartshorn, Anthony and Hosseini, Saghar and Hou, Rui and Inan, Hakan and Kardas, Marcin and Kerkez, Viktor and Khabsa, Madian and Kloumann, Isabel and Korenev, Artem and Koura, Punit Singh and Lachaux, Marie-Anne and Lavril, Thibaut and Lee, Jenya and Liskovich, Diana and Lu, Yinghai and Mao, Yuning and Martinet, Xavier and Mihaylov, Todor and Mishra, Pushkar and Molybog, Igor and Nie, Yixin and Poulton, Andrew and Reizenstein, Jeremy and Rungta, Rashi and Saladi, Kalyan and Schelten, Alan and Silva, Ruan and Smith, Eric Michael and Subramanian, Ranjan and Tan, Xiaoqing Ellen and Tang, Binh and Taylor, Ross and Williams, Adina and Kuan, Jian Xiang and Xu, Puxin and Yan, Zheng and Zarov, Iliyan and Zhang, Yuchen and Fan, Angela and Kambadur, Melanie and Narang, Sharan and Rodriguez, Aurelien and Stojnic, Robert and Edunov, Sergey and Scialom, Thomas},
+  journal={arXiv preprint arXiv:2307.09288},
+  year={2023}
+}
+@techreport{openai2023gpt4,
+  title={{GPT-4} Technical Report},
+  author={{OpenAI}},
+  institution={OpenAI},
+  year={2023},
+  note={\url{https://arxiv.org/abs/2303.08774}}
+}
+@techreport{deepseek2024deepseekv3,
+  title={{DeepSeek-V3} Technical Report},
+  author={{DeepSeek-AI}},
+  institution={DeepSeek},
+  year={2024},
+  note={\url{https://arxiv.org/abs/2412.19437}}
+}
+@misc{anthropic2024claude,
+  title={The {Claude} Model Card and Evaluations},
+  author={{Anthropic}},
+  year={2024},
+  howpublished={\url{https://www.anthropic.com/claude}}
+}
+
+% =====================================================================
+% Tool Use and Function Calling
+% =====================================================================
+@inproceedings{qin2024toolllm,
+  title={{ToolLLM}: Facilitating Large Language Models to Master 16000+ Real-world {APIs}},
+  author={Qin, Yujia and Liang, Shihao and Ye, Yining and Zhu, Kunlun and Yan, Lan and Lu, Yaxi and Lin, Yankai and Cong, Xin and Tang, Xiangru and Qian, Bill and Zhao, Sihan and Hong, Lauren and Tian, Runchu and Xie, Ruobing and Zhou, Jie and Gerstein, Mark and Li, Dahai and Liu, Zhiyuan and Sun, Maosong},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2024}
+}
+@article{patil2023gorilla,
+  title={{Gorilla}: Large Language Model Connected with Massive {APIs}},
+  author={Patil, Shishir G. and Zhang, Tianjun and Wang, Xin and Gonzalez, Joseph E.},
+  journal={arXiv preprint arXiv:2305.15334},
+  year={2023}
+}
+@article{tang2023toolalpaca,
+  title={{ToolAlpaca}: Generalized Tool Learning for Language Models with 3000 Simulated Cases},
+  author={Tang, Qiaoyu and Deng, Ziliang and Lin, Hongyu and Han, Xianpei and Liang, Qiao and Sun, Le},
+  journal={arXiv preprint arXiv:2306.05301},
+  year={2023}
+}
+@article{nakano2021webgpt,
+  title={{WebGPT}: Browser-assisted Question-Answering with Human Feedback},
+  author={Nakano, Reiichiro and Hilton, Jacob and Balaji, Suchir and Wu, Jeff and Ouyang, Long and Kim, Christina and Hesse, Christopher and Jain, Shantanu and Kosaraju, Vineet and Saunders, William and Jiang, Xu and Cobbe, Karl and Eloundou, Tyna and Krueger, Gretchen and Button, Kevin and Knight, Matthew and Chess, Benjamin and Schulman, John},
+  journal={arXiv preprint arXiv:2112.09332},
+  year={2021}
+}
+
+% =====================================================================
+% Retrieval and Memory in LLM Agents
+% =====================================================================
+@inproceedings{lewis2020retrieval,
+  title={Retrieval-Augmented Generation for Knowledge-Intensive {NLP} Tasks},
+  author={Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and Petroni, Fabio and Karpukhin, Vladimir and Goyal, Naman and K{\"u}ttler, Heinrich and Lewis, Mike and Yih, Wen-tau and Rockt{\"a}schel, Tim and Riedel, Sebastian and Kiela, Douwe},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2020}
+}
+@inproceedings{zhong2024memorybank,
+  title={{MemoryBank}: Enhancing Large Language Models with Long-Term Memory},
+  author={Zhong, Wanjun and Guo, Lianghong and Gao, Qiqi and Ye, He and Wang, Yanlin},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2024}
+}
+
+% =====================================================================
+% Workflow, Business Process, and Systems Frameworks (background)
+% =====================================================================
+@book{vanderaalst2016process,
+  title={Process Mining: Data Science in Action},
+  author={van der Aalst, Wil M.P.},
+  publisher={Springer},
+  edition={2nd},
+  year={2016}
+}
+@book{dumas2018fundamentals,
+  title={Fundamentals of Business Process Management},
+  author={Dumas, Marlon and La Rosa, Marcello and Mendling, Jan and Reijers, Hajo A.},
+  publisher={Springer},
+  edition={2nd},
+  year={2018}
+}
+@misc{chase2022langchain,
+  title={{LangChain}: Building applications with {LLM}s through composability},
+  author={Chase, Harrison},
+  year={2022},
+  howpublished={\url{https://github.com/langchain-ai/langchain}}
+}
+@misc{crewai2024,
+  title={{CrewAI}: Framework for orchestrating role-playing autonomous {AI} agents},
+  author={{CrewAI}},
+  year={2024},
+  howpublished={\url{https://github.com/crewAIInc/crewAI}}
+}
+@misc{google2024adk,
+  title={{Agent Development Kit} ({ADK}): Google's open-source framework for building {AI} agents},
+  author={{Google}},
+  year={2024},
+  howpublished={\url{https://google.github.io/adk-docs/}}
+}
+
+% =====================================================================
+% Formal Methods and Verification (background)
+% =====================================================================
+@book{clarke2018model,
+  title={Model Checking},
+  author={Clarke, Edmund M. and Grumberg, Orna and Kroening, Daniel and Peled, Doron and Veith, Helmut},
+  publisher={MIT Press},
+  edition={2nd},
+  year={2018}
+}
+
+% =====================================================================
+% Human-AI Interaction and Mixed-Initiative Systems
+% =====================================================================
+@inproceedings{horvitz1999principles,
+  title={Principles of Mixed-Initiative User Interfaces},
+  author={Horvitz, Eric},
+  booktitle={Proceedings of the {SIGCHI} Conference on Human Factors in Computing Systems (CHI)},
+  pages={159--166},
+  year={1999}
+}
+@article{allen1999mixed,
+  title={Mixed-Initiative Interaction},
+  author={Allen, James F. and Guinn, Curry I. and Horvitz, Eric},
+  journal={{IEEE} Intelligent Systems},
+  volume={14},
+  number={5},
+  pages={14--23},
+  year={1999}
+}
+@inproceedings{amershi2019guidelines,
+  title={Guidelines for Human-{AI} Interaction},
+  author={Amershi, Saleema and Weld, Daniel and Vorvoreanu, Mihaela and Fourney, Adam and Nushi, Besmira and Collisson, Penny and Suh, Jina and Iqbal, Shamsi and Bennett, Paul N. and Inkpen, Kori and Teevan, Jaime and Kikin-Gil, Ruth and Horvitz, Eric},
+  booktitle={Proceedings of the {CHI} Conference on Human Factors in Computing Systems},
+  year={2019}
+}
+@inproceedings{bansal2021does,
+  title={Does the Whole Exceed its Parts? {T}he Effect of {AI} Explanations on Complementary Team Performance},
+  author={Bansal, Gagan and Wu, Tongshuang and Zhou, Joyce and Fok, Raymond and Nushi, Besmira and Kamar, Ece and Ribeiro, Marco Tulio and Weld, Daniel},
+  booktitle={Proceedings of the {CHI} Conference on Human Factors in Computing Systems},
+  year={2021}
+}
+@inproceedings{lai2023towards,
+  title={Towards a Science of Human-{AI} Decision Making: An Overview of Design Space in Empirical Human-Subject Studies},
+  author={Lai, Vivian and Chen, Chacha and Smith-Renner, Alison and Liao, Q. Vera and Tan, Chenhao},
+  booktitle={Proceedings of the {ACM} Conference on Fairness, Accountability, and Transparency (FAccT)},
+  year={2023}
+}
+@article{shneiderman1983direct,
+  title={Direct Manipulation: A Step Beyond Programming Languages},
+  author={Shneiderman, Ben},
+  journal={{IEEE} Computer},
+  volume={16},
+  number={8},
+  pages={57--69},
+  year={1983}
+}
+@inproceedings{hill1992edit,
+  title={{Edit Wear} and {Read Wear}},
+  author={Hill, William C. and Hollan, James D. and Wroblewski, Dave and McCandless, Tim},
+  booktitle={Proceedings of the {SIGCHI} Conference on Human Factors in Computing Systems ({CHI})},
+  pages={3--9},
+  year={1992}
+}

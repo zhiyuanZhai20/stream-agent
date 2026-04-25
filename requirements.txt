@@ -1,0 +1,3 @@
+# Core framework has zero required runtime dependencies beyond the Python
+# stdlib. The OpenAI-compatible LLM backend is optional.
+openai>=1.40.0 ; python_version >= "3.9"
